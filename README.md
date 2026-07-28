@@ -29,13 +29,9 @@ The motion is described by:
 
 The state vector is
 
-\[
-u =
-[x_1,\; y_1,\; x_2,\; y_2,\;
-v_{1x},\; v_{1y},\;
-v_{2x},\; v_{2y},\;
-\lambda_1,\; \lambda_2]
-\]
+$$
+u = [x_1,\; y_1,\; x_2,\; y_2,\; v_{1x},\; v_{1y},\; v_{2x},\; v_{2y},\; \lambda_1,\; \lambda_2]
+$$
 
 where
 
@@ -48,14 +44,12 @@ where
 The rigid rods satisfy the constraints
 
 - First rod:
-  \[
-  x_1^2+y_1^2=l_1^2
-  \]
+  
+   $$x_1^2 + y_1^2 = \ell_1^2$$
 
 - Second rod:
-  \[
-  (x_2-x_1)^2+(y_2-y_1)^2=l_2^2
-  \]
+  
+   $$(x_2 - x_1)^2 + (y_2 - y_1)^2 = \ell_2^2$$
 
 ---
 
@@ -63,9 +57,9 @@ The rigid rods satisfy the constraints
 
 The system is integrated using the **first-order Rosenbrock (ROS1) method** with a complex coefficient
 
-\[
-\alpha=\frac{1+i}{2}.
-\]
+$$
+\alpha = \frac{1+i}{2}.
+$$
 
 At each time step, the program solves a linear system involving the Jacobian matrix of the differential equations.
 
